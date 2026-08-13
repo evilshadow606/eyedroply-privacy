@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Eyedroply Privacy Policy"
+  />
+  <title>Eyedroply Privacy Policy</title>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090b10;
+      --panel: #11151d;
+      --border: #242a38;
+      --text: #f5f7fb;
+      --muted: #aab2c3;
+      --accent: #8b5cf6;
+      --accent-2: #6d3fe0;
+      --max-width: 860px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at top, rgba(139, 92, 246, 0.12), transparent 32%),
+        var(--bg);
+      color: var(--text);
+      font-family:
+        Inter,
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      line-height: 1.7;
+    }
+
+    main {
+      width: min(calc(100% - 32px), var(--max-width));
+      margin: 0 auto;
+      padding: 56px 0 72px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .logo {
+      width: 44px;
+      height: 44px;
+      border: 3px solid var(--accent);
+      border-radius: 50% 50% 50% 6px;
+      transform: rotate(-45deg);
+      position: relative;
+      flex: 0 0 auto;
+    }
+
+    .logo::after {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border-radius: 50%;
+      background: var(--panel);
+    }
+
+    .brand-copy h1 {
+      margin: 0;
+      font-size: 1.6rem;
+      line-height: 1.1;
+    }
+
+    .brand-copy p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    article {
+      background: rgba(17, 21, 29, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 34px;
+      box-shadow: 0 18px 55px rgba(0, 0, 0, 0.28);
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      line-height: 1.2;
+    }
+
+    .effective {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    p {
+      margin: 0 0 22px;
+      color: #d9deea;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    code {
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: #0b0f16;
+      border: 1px solid #262d3a;
+      color: #c4b5fd;
+      font-family:
+        "SFMono-Regular",
+        Consolas,
+        "Liberation Mono",
+        monospace;
+      font-size: 0.92em;
+    }
+
+    footer {
+      margin-top: 22px;
+      text-align: center;
+      color: #7f8797;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        width: min(calc(100% - 22px), var(--max-width));
+        padding-top: 28px;
+      }
+
+      article {
+        padding: 24px 20px;
+        border-radius: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+
+      <div class="brand-copy">
+        <h1>Eyedroply</h1>
+        <p>Pick. Inspect. Save.</p>
+      </div>
+    </div>
+
+    <article>
+      <h2>Privacy Policy</h2>
+      <p class="effective">Effective: August 12, 2026</p>
+
+      <p>
+        Eyedroply is local-first. It does not require an account; sell personal
+        information; use analytics, telemetry, advertising trackers, or remote
+        code; or transmit picked colors, palettes, settings, page content, URLs,
+        or browsing history to Eyedroply or any third party.
+      </p>
+
+      <p>
+        Colors, custom names, favorites, palettes, and the last selected section
+        are stored only in <code>chrome.storage.local</code> in the user's Chrome
+        profile. Users can remove non-favorite history inside Eyedroply and can
+        remove all extension data by uninstalling the extension or clearing its
+        storage through Chrome.
+      </p>
+
+      <p>
+        The native browser EyeDropper returns the selected pixel color to the
+        extension. Eyedroply does not inspect webpage DOM content, run content
+        scripts, request host access, or intentionally collect browsing activity.
+        Local export files are created only when the user explicitly requests
+        them.
+      </p>
+
+      <p>
+        Eyedroply has no server component and no mechanism that sends extension
+        data off the device. Questions about this policy can be raised through
+        the support channel used on the extension's eventual Chrome Web Store
+        listing.
+      </p>
+    </article>
+
+    <footer>
+      © 2026 Eyedroply
+    </footer>
+  </main>
+</body>
+</html>
